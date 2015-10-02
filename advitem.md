@@ -1,5 +1,6 @@
 Advitem is an API designed to randomize the creation of armor and weapons with enchantments and currency value.
 Advitem can be used in /give commands, villagers, chests, and anything else that uses the standard JSON tag syntax.
+
 In this tutorial, we'll create a sample program in the root directory ("/") that requires and uses Advitem.
 First of all, we need to load dcore (nothing works without it) and request Advitem. Put these lines at the start of your program:
 
