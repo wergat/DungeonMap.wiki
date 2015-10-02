@@ -45,9 +45,10 @@ commands.exec(command)
 
 Your program should look like this:
 ```lua
+os.loadAPI(":dungeon/apis/dcore")
 dcore.requireAPI("advitem")
-local tagtable, more = advitem.getEquipment(difficulty,nil,"player",1)
-local command = "/give @p " .. tagtable.id .. "1 0 "
+local tagtable, more = advitem.getEquipment(200,nil,"player")
+local command = "/give @p " .. tagtable.id .. " 1 0 "
 command = command .. dcore.getNBTStringFromTable(tagtable.tag)
 commands.exec(command)
 ```
