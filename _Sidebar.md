@@ -1,1 +1,1 @@
- This is the sidebar including all the pages on the wiki, including APIs.
+Click the arrow pointing right above to see the pages on this wiki.
