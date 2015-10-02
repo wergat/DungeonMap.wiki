@@ -17,8 +17,11 @@ local tagtable, more = advitem.getEquipment(200,nil,"player")
 ```
 
 The first parameter is the difficulty; how good it is. 200 is pretty good; we're talking about enchanted diamond.
+
 The second parameter is the type, which we leave nil to generate it randomly.
+
 The third parameter is the mob type, which is "player" to say that this armor is designed for people like me and you.
+
 The fourth parameter is some debug stuff which we can just leave alone, so that isn't defined.
 
 More contains some extra tidbits that aren't helpful at all. Tagtable is where we get everything.
