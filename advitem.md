@@ -18,8 +18,8 @@ local tagtable, more = advitem.getEquipment(200,nil,"player")
 
 The first parameter is the difficulty; how good it is. 200 is pretty good; we're talking about enchanted diamond.
 The second parameter is the type, which we leave nil to generate it randomly.
-The third parameter is the mob type, which is "player", us, to say that this armor is designed for people.
-The fourth parameter is some debug stuff which we can just leave alone
+The third parameter is the mob type, which is "player" to say that this armor is designed for people like me and you.
+The fourth parameter is some debug stuff which we can just leave alone, so that isn't defined.
 
 More contains some extra tidbits that aren't helpful at all. Tagtable is where we get everything.
 We need to create a /give with this info. First of all, we need the ID. Thankfully, advitem supplies this for us: tagtable.id. Start your command like so:
