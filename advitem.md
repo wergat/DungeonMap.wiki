@@ -16,7 +16,7 @@ To use Advitem, you must first create the actual item. You can do this like:
 local tagtable, more = advitem.getEquipment(200,nil,"player")
 ```
 
-The "1" as the first parameter is the difficulty; how good it is. 200 is pretty good; we're talking about enchanted diamond.
+The first parameter is the difficulty; how good it is. 200 is pretty good; we're talking about enchanted diamond.
 The second parameter is the type, which we leave nil to generate it randomly.
 The third parameter is the mob type, which is "player", us, to say that this armor is designed for people.
 The fourth parameter is some debug stuff which we can just leave alone
