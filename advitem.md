@@ -34,7 +34,7 @@ local command = "/give @p " ..  tagtable.id .. " 1 0 "
 After we set the ID, the count, and the data value (which is not provided, since it is useless), we need the datatag.
 
 As always, Advitem defines the datatag for us as tagtable.tag. Unfortunately, it's not a string, it's a table.
-Thankfully, dcore (mods have this by default) supplies a function to convert tables given by APIs into a string: dcore.getNBTStringFromTable.
+Thankfully, dcore (we included this in the first line of our program) supplies a function to convert tables given by APIs into a string: dcore.getNBTStringFromTable.
 So, using this function, we can add the last tidbit to our command:
 
 ```lua
