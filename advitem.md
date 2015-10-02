@@ -53,4 +53,4 @@ command = command .. dcore.getNBTStringFromTable(tagtable.tag)
 commands.exec(command)
 ```
 
-A randomized piece of equipment should appear in your inventory. If it does, congratulations, your mod works!
+A randomized piece of equipment should appear in your inventory after running it. If it does, congratulations, your program works! If not, then your installation is probably messed up or you forgot a space in the command variable.
