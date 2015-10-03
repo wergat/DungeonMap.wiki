@@ -3,12 +3,12 @@ This API stores varios item data. This is the go-to API, if you want to get info
 ***
 
 ### Functions
-[[getItem(itemID)|getItem]] <br>
-[[setItem(itemID,data)|setItem]] <br>
-[[getName(itemID)|getName]] <br>
-[[getIDWithName(itemName)|getIDWithName]] <br>
-[[getDurability(itemID)|getDurability]] <br>
-[TO ANCHOR](#anchors-in-markdown)
+[getItem(itemID)](#get-item) <br>
+[setItem(itemID,data)](#set-item) <br>
+[getName(itemID)](#get-name) <br>
+[getIDWithName(itemName)](#get-it-with-name) <br>
+[getDurability(itemID)](#get-durability) <br>
+
 ***
 <br>
 <br>
