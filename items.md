@@ -8,7 +8,7 @@ This API stores varios item data. This is the go-to API, if you want to get info
 [[getName(itemID)|getName]] <br>
 [[getIDWithName(itemName)|getIDWithName]] <br>
 [[getDurability(itemID)|getDurability]] <br>
-[[TEST|#anchors-in-markdown]]
+[TO ANCHOR](#anchors-in-markdown)
 ***
 <br>
 <br>
@@ -41,5 +41,4 @@ This API stores varios item data. This is the go-to API, if you want to get info
 <br>
 <br>
 <br>
-
-[create an anchor](#anchors-in-markdown)
+(#anchors-in-markdown)
