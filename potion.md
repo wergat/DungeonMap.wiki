@@ -27,13 +27,13 @@ Let's start creating our /give command, too. This time, we must use "potion" as 
 The damage we preserved, so we can put that instead of 0.
 
 ```lua
-local command = "/give @p potion 1 " .. damage .. " "
+local command = "/give @p potion 1 " .. damage
 ```
 
 The "str" value we defined earlier contains the tag; except, we need to surround it with curly brackets.
 
 ```lua
-command = command .. "{" .. str .. "}"
+command = command .. " {" .. str .. "}"
 ```
 
 Finally, execute the command to retrieve your potion.
@@ -49,8 +49,8 @@ os.loadAPI(":dungeon/apis/dcore")
 dcore.requireAPI("potion")
 local parts,name,damage = potion.generateDropPotion(200)
 local str = potion.ctnbt(parts,name)
-local command = "/give @p potion 1 " .. damage .. " "
-command = command .. "{" .. str .. "}"
+local command = "/give @p potion 1 " .. damage
+command = command .. " {" .. str .. "}"
 commands.exec(command)
 ```
 
