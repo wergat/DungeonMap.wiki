@@ -10,36 +10,13 @@ This API stores varios item data. This is the go-to API, if you want to get info
 [getDurability(itemID)](#get-durability) <br>
 
 ***
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-[TO ANCHOR](#anchors-in-markdown)
-## Chapter 1 <a name="anchors-in-markdown"></a>
+
+### <u>getItem</u> <a name="get-item"></a>
+Use this function to get table full of informations for a specific item, using it's ID.
+
+**Input: ** <br>
+• itemID; number
+
+**Ouput: ** <br>
+• itemData; table
+
