@@ -41,4 +41,4 @@ This API stores varios item data. This is the go-to API, if you want to get info
 <br>
 <br>
 <br>
-(#anchors-in-markdown)
+[TO ANCHOR](#anchors-in-markdown)
