@@ -1,6 +1,6 @@
 All mods have the ability to modify existing APIs. Here's how.
 
-First of all, in your mod's folder, create a file with the name of the API you wish to modify, such as "advitem".
+First of all, in your example mod's folder, create a file with the name of the API you wish to modify, such as "advitem".
 As the first line of this "advitem", put
 
 ```lua
