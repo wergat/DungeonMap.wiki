@@ -16,7 +16,9 @@ To use Advitem, you must first create the actual item. You can do this like:
 local tagtable, more = advitem.getEquipment(200,nil,"player")
 ```
 
-The function parameters are: advitem.getEquipment(difficulty,type,player,forceQ).
+The function parameters are: advitem.getEquipment(difficulty,type,mob_type,forceQ).
+
+Type can be 1-5, 1 being weapon, 2 being boots, etc. mob_type can be "zombie", but usually it's "player", saying it's meant for people that actually have brains and kidneys and stuff.
 
 More contains some extra tidbits that aren't helpful at all. Tagtable is where we get everything.
 We need to create a /give with this info. First of all, we need the ID. Thankfully, advitem supplies this for us: tagtable.id. Start your command like so:
