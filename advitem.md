@@ -16,7 +16,7 @@ To use Advitem, you must first create the actual item. You can do this like:
 local tagtable, more = advitem.getEquipment(200,nil,"player")
 ```
 
-The function parameters are: advitem.getEquipment(difficulty,type,mob_type,forceQ).
+The function parameters are: advitem.getEquipment(difficulty,type,mob_type,forceQ,enable_easter_egg).
 
 Type can be 1-5, 1 being weapon, 2 being boots, etc. mob_type can be "zombie", but usually it's "player", saying it's meant for people that actually have brains and kidneys and stuff.
 
