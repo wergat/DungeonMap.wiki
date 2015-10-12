@@ -20,6 +20,17 @@ The function parameters are: advitem.getEquipment(difficulty,type,mob_type,force
 
 Type can be 1-5, 1 being weapon, 2 being boots, etc. mob_type can be "zombie", but usually it's "player", saying it's meant for people that actually have brains and kidneys and stuff.
 
+It should be noted that if the level is low enough then Advitem doesn't have to return something: to counter this, we should wrap our give command in an if statement.
+
+```lua
+if tagtable.tag then
+    --There's an item, let's make the item!
+else
+    --Woops, no item, let's not make the item.
+    print("Did not get item.")
+end
+```
+
 More contains some extra tidbits that aren't helpful at all. Tagtable is where we get everything.
 We need to create a /give with this info. First of all, we need the ID. Thankfully, advitem supplies this for us: tagtable.id. Start your command like so:
 
@@ -48,9 +59,13 @@ Your program should look like this:
 os.loadAPI(":dungeon/apis/dcore")
 dcore.requireAPI("advitem")
 local tagtable, more = advitem.getEquipment(200,nil,"player")
-local command = "/give @p " .. tagtable.id .. " 1 0 "
-command = command .. dcore.getNBTStringFromTable(tagtable.tag)
-commands.exec(command)
+if tagtable.tag then
+    local command = "/give @p " .. tagtable.id .. " 1 0 "
+    command = command .. dcore.getNBTStringFromTable(tagtable.tag)
+    commands.exec(command)
+else
+    print("No item given.")
+end
 ```
 
 A randomized piece of equipment should appear in your inventory after running it. If it does, congratulations, your program works! If not, then your installation is probably messed up or you forgot a space in the command variable.
