@@ -1,15 +1,7 @@
 All mods have the ability to modify existing APIs. Here's how.
 
 First of all, in your example mod's folder, create a file with the name of the API you wish to modify, such as "advitem".
-As the first line of this "advitem", put
-
-```lua
-os.loadAPI(":dungeon/apis/dcore")
-```
-
-That line is essential to every DungeonMap file. Usually mods don't require it, as it's loaded by the program using that API, but it's good to be safe.
-Now, you can write Lua code in your "advitem" file that is also loaded when a person requires advitem.
-For example, put this code in your "advitem" file.
+As an example, put this code in your custom "advitem" file.
 
 ```lua
 function test()
