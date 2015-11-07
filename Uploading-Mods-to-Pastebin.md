@@ -38,6 +38,6 @@ When you update your mod, follow the steps until you upload the compressed file 
 
 ![Changing install_file](https://i.gyazo.com/bb82f068b20ea0a72e7a87ff75b612f8.png)
 
-You can now run dungeon/install_mod, and copy in your pastebin code, and install your mod.
+You can now run dungeon/install_mod, copy in your pastebin code, and install your mod.
 
 ![Installing a mod](https://i.gyazo.com/2141c9400b3e64dc68dfff6f4df182a6.png)
