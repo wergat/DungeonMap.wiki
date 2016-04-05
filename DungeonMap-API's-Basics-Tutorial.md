@@ -35,7 +35,11 @@ The function [[dcore.convertTableToNBT|dcoreconverttabletonbt]] converts any tab
 ```lua
  commands.exec("/summon Item ~ ~1 ~ "..itemNBT)
 ```
-Now we can summon that item right above the Command-Computer.
+Now we can summon that item right above the Command-Computer. This is a really simple command, you can spawn a item even without dcore.convertTableToNBT, but things get complicated quickly. There are more advanced tutorials here for you. 
+Here is the whole code again, in a much simpler fashion:
+```lua
+ commands.summon("Item ~ ~1 ~ "..dcore.convertTableToNBT{Item = {Count = 1,id = "minecraft:iron_sword"}})
+```
 
 
 
