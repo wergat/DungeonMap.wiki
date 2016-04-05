@@ -3,15 +3,15 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ### Function List
 * [[advitem|advitem#advitemnewitem]]
 * [[getRarityColor|advitem#advitemgetraritycolor]]
-* [[getRarityLevelOfItem|advitem#]]
-* [[getEnchantmentForItem|advitem#]]
-* [[registerWeapon|advitem#]]
-* [[registerArmor|advitem#]]
-* [[registerAttribute|advitem#]]
-* [[getAttribute|advitem#]]
-* [[getAttributeForItem|advitem#]]
-* [[registerAttributeType|advitem#]]
-* [[getEquipmentForChest|]]
+* [[getRarityLevelOfItem|advitem#advitemgetraritylevelofitem]]
+* [[getEnchantmentForItem|advitem#advitemgetenchantmentforitem]]
+* [[registerWeapon|advitem#advitemregisterweapon]]
+* [[registerArmor|advitem#advitemregisterarmor]]
+* [[registerAttribute|advitem#advitemregisterattribute]]
+* [[getAttribute|advitem#advitemgetattribute]]
+* [[getAttributeForItem|advitem#advitemgetattributeforitem]]
+* [[registerAttributeType|advitem#advitemregisterattributetype]]
+* [[getEquipmentForChest|advitem#advitemgetequipmentforchest]]
 
 ***
 
