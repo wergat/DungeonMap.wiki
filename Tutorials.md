@@ -1,1 +1,1 @@
-<List>
+* https://github.com/wergat/DungeonMap/wiki/API-Modification
