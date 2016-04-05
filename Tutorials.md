@@ -1,8 +1,8 @@
-*** Basics ***
+***Basics***
 * [[Basic's Tutorial|DungeonMap-API's-Basics-Tutorial]]
 
-*** Modding ***
+***Modding***
 * [[Basic Modding Tutorial|Modding-Tutorial-#1]]
 
-*** API's ***
+***API's***
 * [[AdvItem Tutorial #1|advitem-Toturial-1]]
