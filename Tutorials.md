@@ -3,7 +3,7 @@
 
 ***Modding***
 * [[Adding functions to API's|Modding-Tutorial-#1]]
-* [[Chaning existing API functions|Modding-Tutorial-#2]]
+* [[Changing existing API functions|Modding-Tutorial-#2]]
 
 ***API's***
 * [[AdvItem Tutorial #1|advitem-Toturial-1]]
