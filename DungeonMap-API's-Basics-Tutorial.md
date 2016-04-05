@@ -30,7 +30,7 @@ Lets make a table with some data for the item we want to summon.
 ```lua
  local itemNBT = dcore.convertTableToNBT({Item = itemTable})
 ```
-The function [[dcore.convertTableToNBT|dcoreconverttabletonbt]] converts any table into NBT that can be used in commands, like /summon, /entitydata or /blockdata. **NBT is not the same as JSON, you cannot use JSON in those commands.** itemNBT is a string, and can be used easily within any command now.
+The function [[dcore.convertTableToNBT|dcoreconverttabletonbt]] converts any table into NBT that can be used in commands, like /summon, /entitydata or /blockdata. **NBT is not the same as JSON, you cannot use JSON in those commands.** ``itemNBT`` is a string, and can be used easily within any command now.
 
 ```lua
  commands.exec("/summon Item ~ ~1 ~ "..itemNBT)
