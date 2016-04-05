@@ -1,5 +1,36 @@
-Advitem is an API designed to randomize the creation of armor and weapons with enchantments and currency value.
-Advitem can be used in /give commands, villagers, chests, and anything else that uses the standard JSON tag syntax.
+Advitem is an API designed to randomize the creation of armor and weapons with properties like enchantments and attribute modifiers. This API can be used to generate random items for mobs to wear, villagers to trade with or to equip the player with.
+
+### Function List
+* [[newItem|#advitemnewitem]]
+* getRarityColor
+* getRarityLevelOfItem
+* getEnchantmentForItem
+* registerWeapon
+* registerArmor
+* registerAttribute
+* getAttribute
+* getAttributeForItem
+* registerAttributeType
+* getEquipmentForChest
+
+***
+
+### ``advitem.newItem()``
+### ``advitem.getRarityColor()``
+### ``advitem.getRarityLevelOfItem()``
+### ``advitem.getEnchantmentForItem()``
+### ``advitem.registerWeapon()``
+### ``advitem.registerArmor()``
+### ``advitem.registerAttribute()``
+### ``advitem.getAttribute()``
+### ``advitem.getAttributeForItem()``
+### ``advitem.registerAttributeType()``
+### ``advitem.getEquipmentForChest()``
+
+
+
+
+
 
 In this tutorial, we'll create a sample program in the root directory ("/") that requires and uses Advitem.
 First of all, we need to load dcore (nothing works without it) and request Advitem. Put these lines at the start of your program:
@@ -69,3 +100,4 @@ end
 ```
 
 A randomized piece of equipment should appear in your inventory after running it. If it does, congratulations, your program works! If not, then your installation is probably messed up or you forgot a space in the command variable.
+***
