@@ -21,7 +21,11 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ***
 
 ### ``advitem.newItem()``
-> Returns
+> Returns: Object of the item
+> Arguments: either a string with the type of the item. -> See items/itemtypes
+> Arguments: or table
+> 
+
 
 
 
