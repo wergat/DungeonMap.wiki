@@ -26,8 +26,12 @@ Creates a new Item using some Inputs. This is the main function of this api you 
 Arguments: [String|Table]  
 * String: Type of item, see itemtypes for more informations.  
 * Table: Varios table indexies can be used as input.  
-  `` itemType ``
-
+  `` itemType ``: Type of the item, just like the string input.
+  `` rarity ``: Rarity of the item, see further below.
+  `` rarityMinLevel ``: Minimum Rarity of the item, higher values will be randomized.
+  `` attributes ``: Set some attributes like enchantments and attribute modifiers yourself.
+  `` itemLevel ``: Higher value -> Higher item value
+  `` itemTier ``: Tier of the item, look this up in items.
 
 
 ### ``advitem.getRarityColor()``
