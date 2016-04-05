@@ -1,7 +1,7 @@
 Advitem is an API designed to randomize the creation of armor and weapons with properties like enchantments and attribute modifiers. This API can be used to generate random items for mobs to wear, villagers to trade with or to equip the player with.
 
 ### Function List
-* [[newItem|#advitemnewitem]]
+* [[advitem|advitem#advitemnewitem]]
 * getRarityColor
 * getRarityLevelOfItem
 * getEnchantmentForItem
