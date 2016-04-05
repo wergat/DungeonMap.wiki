@@ -1,4 +1,4 @@
-All mods have the ability to modify existing APIs. Here's how.
+All mods have the ability to add functions to existing APIs. Here's how.
 
 First of all, in your example mod's folder, create a file with the name of the API you wish to modify, such as "advitem".
 As an example, put this code in your custom "advitem" file.
