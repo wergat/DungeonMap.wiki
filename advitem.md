@@ -21,6 +21,10 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ***
 
 ### ``advitem.newItem()``
+> Returns
+
+
+
 ### ``advitem.getRarityColor()``
 ### ``advitem.getRarityLevelOfItem()``
 ### ``advitem.getEnchantmentForItem()``
