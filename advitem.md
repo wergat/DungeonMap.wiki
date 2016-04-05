@@ -13,6 +13,11 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 * [[registerAttributeType|advitem#advitemregisterattributetype]]
 * [[getEquipmentForChest|advitem#advitemgetequipmentforchest]]
 
+### Tutorials about this topic
+* Part 1
+* Part 2
+* Part 3
+
 ***
 
 ### ``advitem.newItem()``
@@ -27,8 +32,7 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ### ``advitem.registerAttributeType()``
 ### ``advitem.getEquipmentForChest()``
 
-
-
+***
 
 
 
