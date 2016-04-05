@@ -23,7 +23,7 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ### ``advitem.newItem()``
 Creates a new Item using some Inputs. This is the main function of this api you will be using.  
 
-Arguments: [String|Table]  
+**Arguments**: [String|Table]  
 * String: Type of item, see itemtypes for more informations.  
 * Table: Varios table indexies can be used as input.  
   `` itemType ``: Type of the item, just like the string input.  
@@ -32,6 +32,11 @@ Arguments: [String|Table]
   `` attributes ``: Set some attributes like enchantments and attribute modifiers yourself.  
   `` itemLevel ``: Higher value -> Higher item value.  
   `` itemTier ``: Tier of the item, look this up in items.  
+
+**Returns**: [Item Object]
+
+***
+
 
 
 ### ``advitem.getRarityColor()``
