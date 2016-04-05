@@ -36,18 +36,44 @@ Creates a new Item using some Inputs. This is the main function of this api you 
 **Returns**: [Item Object]
 
 ***
-### ``advitem.getRarityColor()``
+### ``advitem.getRarityColor()``  
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.getRarityLevelOfItem()``
+** Arguments **: []  
+** Returns **: [] 
 ### ``advitem.getEnchantmentForItem()``
+** Arguments **: []  
+** Returns **: [] 
 ### ``advitem.registerWeapon()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.registerArmor()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.registerAttribute()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.getAttribute()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.getAttributeForItem()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.registerAttributeType()``
+** Arguments **: []  
+** Returns **: []  
+***  
 ### ``advitem.getEquipmentForChest()``
-
-***
+** Arguments **: []  
+** Returns **: []  
+***  
 
 
 
