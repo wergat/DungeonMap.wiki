@@ -2,7 +2,8 @@
 * [[Basic's Tutorial|DungeonMap-API's-Basics-Tutorial]]
 
 ***Modding***
-* [[Basic Modding Tutorial|Modding-Tutorial-#1]]
+* [[Adding functions to API's|Modding-Tutorial-#1]]
+* [[Chaning existing API functions|Modding-Tutorial-#2]]
 
 ***API's***
 * [[AdvItem Tutorial #1|advitem-Toturial-1]]
