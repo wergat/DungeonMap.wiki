@@ -36,9 +36,6 @@ Creates a new Item using some Inputs. This is the main function of this api you 
 **Returns**: [Item Object]
 
 ***
-
-
-
 ### ``advitem.getRarityColor()``
 ### ``advitem.getRarityLevelOfItem()``
 ### ``advitem.getEnchantmentForItem()``
