@@ -1,4 +1,4 @@
-The system used to place mods on Pastebin for user installation can be complicated at time, but it's fairly basic.
+The system used to place mods on Pastebin for user installation can be complicated at times, but it's fairly basic.
 
 Essentially, it's just a bundle of tables. 
 
