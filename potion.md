@@ -1,10 +1,12 @@
 The potion API is the sister of advitem, with the only exception being that it creates randomized potions instead.
 Here's how to use it.
 
-First of all, create a program in the root directory ("/") with these two lines:
+First of all, create a program in the root directory ("/") with these lines:
 
 ```lua
-os.loadAPI(":dungeon/apis/dcore")
+if dcore then
+    os.loadAPI(":dungeon/apis/dcore")
+end
 dcore.requireAPI("potion")
 ```
 
