@@ -22,13 +22,13 @@ local itemID = 299
 local itemData = items.getItem(itemID)
 
 -- Prints the name of the item with id 299, a leather tunic.
-print(itemData["Name])
+print(itemData["Name"])
 ``` 
 
 ### <u>setItem</u> <a name="set-item"></a>
 Use this function to add a new item to the api, or to edit an already existing item.
 ```lua
 -- How to change the name of item with id 2
-local itemID = 299
+local itemID = 2
 ``` 
 
