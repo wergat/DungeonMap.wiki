@@ -5,13 +5,13 @@ This folder should be named after some unique name for your mod. You can change 
 
 First of all, in your example mod's folder, create a file with the name of the API you wish to modify, such as "advitem". You need to put this file into a apis folder inside your mod folder. The folder structure would look like this:
 ``` :dungeon/mods/MODNAME/apis/ ```
-As an example, put this code in your custom "advitem" file.
-
+As an example, put this code in your custom "advitem" file inside said folder.
 ```lua
 function test()
     return "Hello, world!"
 end
 ```
+
 Now, you can make a program with these lines in the root directory ("/"):
 
 ```lua
