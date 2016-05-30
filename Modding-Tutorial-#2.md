@@ -20,9 +20,13 @@ local itemObject = oldNewItem()
 
 Now we want to change a part of the lore. For this we want to change the `itemObject.autoLore()` function so it does add another line we define. But we still want to use the old function, so we need to save it.
 ```lua
+-- Save the old AutoLore function
 local oldLore = itemObject.autoLore
+-- Override the old autoLore function
 itemObject.autoLore = function(self)
+ -- Add a custom line to the freshly generated item
  table.insert(self.tag.display.Lore,"\"New Line nobody has seen before!\"")
+ -- Call the old function and return whatever it returns
  return oldLore(self)
 end
 ```
