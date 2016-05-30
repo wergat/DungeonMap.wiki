@@ -1,5 +1,8 @@
 All mods have the ability to add functions to existing APIs. Here's how.
 
+To add a mod, all you have to do is to create a new folder in the mods/ folder.
+This folder should be named after some unique name for your mod. You can change the displayed name in a config file that gets put into this folder, you can read about that here.
+
 First of all, in your example mod's folder, create a file with the name of the API you wish to modify, such as "advitem".
 As an example, put this code in your custom "advitem" file.
 
