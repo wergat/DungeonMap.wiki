@@ -16,7 +16,7 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 ### Tutorials about this topic
 * Part 1
 * Part 2
-* Part 3
+* [[How mod a function|Modding Tutorial #2]]
 
 ***
 
