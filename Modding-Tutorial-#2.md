@@ -6,7 +6,7 @@ For this, we need to create called "advitem" in the /apis folder.
 
 First, we need to save the original function.
 ```lua
-local oldNewItem = newItem
+local oldNewItem = advitem.newItem
 ```
 Now, we need to create a function to override the function that creates a new item.
 ```lua
