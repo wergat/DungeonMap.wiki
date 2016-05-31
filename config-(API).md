@@ -3,12 +3,12 @@ This API loads settings from a corgi file. It is being loaded by the [[dcore API
 ### Function List
 * [[setDefault|config (API)#setDefault]]
 * [[restoreDefault|config (API)#restoreDefault]]
-* [[softInit|dcore (API)#softInit]]
-* [[conditionalSet|dcore (API)#conditionalSet]]
-* [[get|dcore (API)#get]]
-* [[set|dcore (API)#set]]
-* [[load|dcore (API)#load]]
-* [[save|dcore (API)#save]]
+* [[softInit|config (API)#softInit]]
+* [[conditionalSet|config (API)#conditionalSet]]
+* [[get|config (API)#get]]
+* [[set|config (API)#set]]
+* [[load|config (API)#load]]
+* [[save|config (API)#save]]
 
 
 
