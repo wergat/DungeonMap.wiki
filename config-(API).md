@@ -28,7 +28,7 @@ This function restores the current settings back to default.
 ### ``config.softInit()``  
 **Arguments**: \[string,any\] (key,value)  
 **Returns**: [any]  
-Changes the default of setting **string** to any, then sets the value of setting **string** to any if not set already. It will return the current value of the setting **setting**
+Changes the default of setting **key** to any, then sets the value of setting **key** to **value** if not set already. It will return the current value of the setting **key**
 
 ***
 ### ``config.conditionalSet()``  
