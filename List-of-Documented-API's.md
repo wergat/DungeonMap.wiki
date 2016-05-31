@@ -17,5 +17,9 @@
 * [[npc|npc (API)]]
 
 ## API's added by official mods ##
-**Sets and Settlers**
-**
+**[[Sets and Settlers|Sets and Settlers]]**
+**Ruins and Rituals|Ruins and Rituals]]**
+**Bosses and Bards|Bosses and Bards]]**
+**Magic and Mages|Magic and Mages]]**
+**Drugs and Dealers|Drugs and Dealers]]**
+**DungeonArena|DungeonArena]]**
