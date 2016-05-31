@@ -3,8 +3,8 @@
 * [[config|config (API)]]
 
 ** Item Related APIs **
-* [[advitem|advitem]]
-* [[items|items]]
-* [[potion|potion]]
+* [[advitem|advitem (API)]]
+* [[items|items (API)]]
+* [[potion|potion (API)]]
 
 ** Generation related APIs **
