@@ -6,5 +6,6 @@ Also adds Settlers & Villages, but thats still in development.
 ## API's
 **API's it changes:**
 * [[Advitem|Advitem (API)]]
-* [[Items|Items (API)]]  
+* [[Items|Items (API)]]
+
 **API's it adds:**
