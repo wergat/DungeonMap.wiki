@@ -40,7 +40,7 @@ Returns the value of the setting **key**.
 
 ***
 ### ``config.get()``  
-**Arguments**: \[string\] (key) 
+**Arguments**: \[string\] (key)  
 **Returns**: [any]  
 Returns the value of the setting **key**.
 
