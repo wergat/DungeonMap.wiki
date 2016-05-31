@@ -1,7 +1,7 @@
 Dcore is the basic API that every single API, program, and mod runs off of. Every single script in this map loads dcore/needs to load dcore, meaning that every single function in this API is available to all mods & scripts.
 
 ### Function List
-* [[print_log|advitem#advitemnewitem]]
+* [[print_log|advitem#dcoreprintlog]]
 * [[getRarityColor|advitem#advitemgetraritycolor]]
 * [[getRarityLevelOfItem|advitem#advitemgetraritylevelofitem]]
 * [[getEnchantmentForItem|advitem#advitemgetenchantmentforitem]]
