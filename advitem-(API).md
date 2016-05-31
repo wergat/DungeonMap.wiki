@@ -1,17 +1,17 @@
 Advitem is an API designed to randomize the creation of armor and weapons with properties like enchantments and attribute modifiers. This API can be used to generate random items for mobs to wear, villagers to trade with or to equip the player with.
 
 ### Function List
-* [[advitem|advitem#advitemnewitem]]
-* [[getRarityColor|advitem#advitemgetraritycolor]]
-* [[getRarityLevelOfItem|advitem#advitemgetraritylevelofitem]]
-* [[getEnchantmentForItem|advitem#advitemgetenchantmentforitem]]
-* [[registerWeapon|advitem#advitemregisterweapon]]
-* [[registerArmor|advitem#advitemregisterarmor]]
-* [[registerAttribute|advitem#advitemregisterattribute]]
-* [[getAttribute|advitem#advitemgetattribute]]
-* [[getAttributeForItem|advitem#advitemgetattributeforitem]]
-* [[registerAttributeType|advitem#advitemregisterattributetype]]
-* [[getEquipmentForChest|advitem#advitemgetequipmentforchest]]
+* [[advitem|advitem (API)#advitemnewitem]]
+* [[getRarityColor|advitem (API)#advitemgetraritycolor]]
+* [[getRarityLevelOfItem|advitem (API)#advitemgetraritylevelofitem]]
+* [[getEnchantmentForItem|advitem (API)#advitemgetenchantmentforitem]]
+* [[registerWeapon|advitem (API)#advitemregisterweapon]]
+* [[registerArmor|advitem (API)#advitemregisterarmor]]
+* [[registerAttribute|advitem (API)#advitemregisterattribute]]
+* [[getAttribute|advitem (API)#advitemgetattribute]]
+* [[getAttributeForItem|advitem (API)#advitemgetattributeforitem]]
+* [[registerAttributeType|advitem (API)#advitemregisterattributetype]]
+* [[getEquipmentForChest|advitem (API)#advitemgetequipmentforchest]]
 
 ### Tutorials about this topic
 * [[Tutorial on how to use the Advitem API|Advitem-tutorial]]
