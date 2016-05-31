@@ -9,6 +9,7 @@ Here is basic version you can Copy-Paste in your folder.
   newestVersion = 1,
   install_file = "",
   active = true,
-}```
+}
+```
 
 You should leave the active part on true, so the mod is active when it is installed.
