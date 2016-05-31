@@ -1,0 +1,1 @@
+The player API offers the ability to precisely control players via commands. You can use it to get a players scribed value, the player's position and much more.
