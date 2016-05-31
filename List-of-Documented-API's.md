@@ -1,6 +1,7 @@
 ## Core APIs ##
 * [[dcore|dcore (API)]]
 * [[config|config (API)]]
+* [[thread|thread (API)]]
 
 ## Item data/generation APIs ##
 * [[advitem|advitem (API)]]
