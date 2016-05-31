@@ -11,7 +11,7 @@ dcore.requireAPI("advitem")
 ```
 
 Advitem, at it's core, is very simple and easy to use. Advitem & it's sisters APIs are all based off of objects.
-To start with Advitem, you must create a table with the arguments you want to use. These include itemType, rarity, etc. See [[advitem|advitem]] for more information. For this example, we'll just use a basic table only giving the level and not anything else. Nest these arguments in the function [[advitem.newItem()|advitem#advitemnewitem]].
+To start with Advitem, you must create a table with the arguments you want to use. These include itemType, rarity, etc. See [[advitem|advitem (API)]] for more information. For this example, we'll just use a basic table only giving the level and not anything else. Nest these arguments in the function [[advitem.newItem()|advitem (API)#advitemnewitem]].
 
 ```lua
 local item = advitem.newItem({itemLevel = 100})
