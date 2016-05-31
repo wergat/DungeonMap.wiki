@@ -14,17 +14,20 @@ This API loads settings from a corgi file. It is being loaded by the [[dcore API
 
 ***
 ### ``config.setDefault()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: [string,any]  
+**Returns**: nothing
+This function sets a default for the setting <key> to the value <any>
 
 ***
 ### ``config.restoreDefault()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: none
+**Returns**: nothing
+This function restores the current settings back to default.
+
 
 ***
 ### ``config.softInit()``  
-**Arguments**: []  
+**Arguments**: [string,any]  
 **Returns**: []  
 
 ***
