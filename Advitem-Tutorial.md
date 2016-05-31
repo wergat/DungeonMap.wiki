@@ -17,7 +17,7 @@ To start with Advitem, you must create a table with the arguments you want to us
 local item = advitem.newItem({itemLevel = 100})
 ```
 
-This won't remain for long, since we must call functions on this using the symbol ":". See [[advitem|advitem]] for a full list of them, but in this case we will just skip directly to creating the item.
+This won't remain for long, since we must call functions on this using the symbol ":". See [[advitem|advitem (API)]] for a full list of them, but in this case we will just skip directly to creating the item.
 
 ```lua
 local item_data = advitem.newItem({itemLevel = 100}):autoNBT()
