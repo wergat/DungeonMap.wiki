@@ -16,6 +16,9 @@
 * [[mob|mob (API)]]
 * [[npc|npc (API)]]
 
+## Misc. APIs ##
+* [[cmd|cmd (API)]]
+
 ## API's added by official mods ##
 **[[Sets and Settlers|Sets and Settlers]]**  
 **[[Ruins and Rituals|Ruins and Rituals]]**  
