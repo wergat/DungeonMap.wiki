@@ -13,3 +13,5 @@ Here is basic version you can Copy-Paste in your folder.
 ```
 
 You should leave the active part on true, so the mod is active when it is installed.
+
+There is also a program made for you that makes it really easy to change such a mod.info
