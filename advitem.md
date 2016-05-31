@@ -14,7 +14,7 @@ Advitem is an API designed to randomize the creation of armor and weapons with p
 * [[getEquipmentForChest|advitem#advitemgetequipmentforchest]]
 
 ### Tutorials about this topic
-* Part 1
+* [[Tutorial on how to use the Advitem API|Advitem-tutorial]]
 * Part 2
 * [[How mod a function|Modding Tutorial #2]]
 
