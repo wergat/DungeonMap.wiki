@@ -32,17 +32,20 @@ Changes the default of setting **key** to any, then sets the value of setting **
 
 ***
 ### ``config.conditionalSet()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string,any\] (key,value)  
+**Returns**: [any]  
+Changes the value of setting **key**, but only if it has not been set already.
+Returns the value of the setting **key**.
+
 
 ***
 ### ``config.get()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string\] (key) 
+**Returns**: [any]  
 
 ***
 ### ``config.set()``  
-**Arguments**: []  
+**Arguments**: \[string,any\] (key,value)   
 **Returns**: []
 
 ***
