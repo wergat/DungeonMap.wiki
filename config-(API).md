@@ -47,7 +47,7 @@ Returns the value of the setting **key**.
 ***
 ### ``config.set()``  
 **Arguments**: \[string,any\] (key,value)   
-**Returns**: nothing
+**Returns**: nothing  
 Sets the value of setting **key** to **value**.
 
 
