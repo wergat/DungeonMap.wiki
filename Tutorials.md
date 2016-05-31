@@ -6,4 +6,4 @@
 * [[Changing existing API functions|Modding-Tutorial-#2]]
 
 ***API's***
-* [[AdvItem Tutorial #1|advitem-Toturial-1]]
+* [[AdvItem Tutorial|advitem-Toturial]]
