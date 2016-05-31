@@ -1,3 +1,5 @@
+This is a tutorial about the advanced item API. You can learn more about it in the [[official documentation|advitem (API)]].
+
 Be sure to know the basics about the DungeonMap APIs, before you start with this tutorial.
 First off, you should start your program by loading dcore (if needed) & advitem.
 
