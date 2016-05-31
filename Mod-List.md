@@ -1,3 +1,10 @@
+Here is a list of official mods, made by the guys who made the Dungeon Engine.
+
+Custom Games
+* Dungeon Arena
+
+### Gameplay Enhancements Mods 
+Those Mods enhance the default experience, can be disabled and enabled at will.
 * [[Sets and Settlers|Sets and Settlers]]
 * Ruins and Rituals
 * Bosses and Bards
