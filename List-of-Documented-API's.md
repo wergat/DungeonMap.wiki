@@ -6,5 +6,6 @@
 * [[advitem|advitem (API)]]
 * [[items|items (API)]]
 * [[potion|potion (API)]]
+* [[ench|ench (API)]]
 
 ** Generation related APIs **
