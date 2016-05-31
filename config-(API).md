@@ -8,7 +8,7 @@ This API loads settings from a corgi file. It is being loaded by the [[dcore API
 * [[get|config (API)#configget]]
 * [[set|config (API)#configset]]
 * [[load|config (API)#configload]]
-* [[save|config (API)#configsave()]]
+* [[save|config (API)#configsave]]
 
 
 
