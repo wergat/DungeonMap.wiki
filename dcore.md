@@ -1,24 +1,26 @@
 Dcore is the basic API that every single API, program, and mod runs off of. Every single script in this map loads dcore/needs to load dcore, meaning that every single function in this API is available to all mods & scripts.
 
 ### Function List
-* [[print_log|advitem#dcoreprintlog]]
-* [[getRarityColor|advitem#advitemgetraritycolor]]
-* [[getRarityLevelOfItem|advitem#advitemgetraritylevelofitem]]
-* [[getEnchantmentForItem|advitem#advitemgetenchantmentforitem]]
-* [[registerWeapon|advitem#advitemregisterweapon]]
-* [[registerArmor|advitem#advitemregisterarmor]]
-* [[registerAttribute|advitem#advitemregisterattribute]]
-* [[getAttribute|advitem#advitemgetattribute]]
-* [[getAttributeForItem|advitem#advitemgetattributeforitem]]
-* [[registerAttributeType|advitem#advitemregisterattributetype]]
-* [[getEquipmentForChest|advitem#advitemgetequipmentforchest]]
+* [[print_log|dcore#dcoreprint_log]]
+* [[requireAPI|dcore#dcorerequireAPI]]
+* [[Error|dcore#dcoreError]]
+* [[Warning|dcore#dcoreWarning]]
+* [[loadSimilarApis|dcore#dcoreloadSimilarApis]]
+* [[runFileInAllMods|dcore#dcorerunFileInAllMods]]
+* [[checkForNewMessage|dcore#dcorecheckForNewMessage]]
+* [[openChannel|dcore#dcoreopenChannel]]
+* [[send|dcore#dcoresend]]
+* [[getEngineVersion|dcore#dcoregetEngineVersion]]
+* [[getBuild|dcore#dcoregetBuild]]
+* [[version|dcore#dcoreversion]]
+* [[getNBTStringFromTable|dcore#dcoregetNBTStringFromTable]]
+* [[convertTableToNBT|dcore#dcoreconvertTableToNBT]]
+
 
 ***
-
 ### ``dcore.print_log()``  
 **Arguments**: []  
 **Returns**: []  
-
 ***
 ### ``dcore.requireAPI()``  
 **Arguments**: []  
