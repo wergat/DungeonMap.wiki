@@ -22,7 +22,7 @@ This function sets a default for the setting **key** to the value **any**
 ### ``config.restoreDefault()``  
 **Arguments**: none  
 **Returns**: nothing  
-This function restores the current settings back to default.
+This function restores the current settings back to default. All changes are being overwritten.
 
 ***
 ### ``config.softInit()``  
@@ -42,18 +42,23 @@ Returns the value of the setting **key**.
 ### ``config.get()``  
 **Arguments**: \[string\] (key) 
 **Returns**: [any]  
+Returns the value of the setting **key**.
 
 ***
 ### ``config.set()``  
 **Arguments**: \[string,any\] (key,value)   
-**Returns**: []
+**Returns**: nothing
+Sets the value of setting **key** to **value**.
+
 
 ***
 ### ``config.load()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: none  
+**Returns**: nothing  
+Loads the saved config file into memory. All changes to the currently saved settings are overwritten. The file can be found at `:dungeon/dcore/config.cfg`.
 
 ***
 ### ``config.save()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: none  
+**Returns**: nothing  
+Saves the current settings to a file. The file can be found at `:dungeon/dcore/config.cfg`.
