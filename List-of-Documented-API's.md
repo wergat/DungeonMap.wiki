@@ -15,3 +15,6 @@
 * [[entity|entity (API)]]
 * [[mob|mob (API)]]
 * [[npc|npc (API)]]
+
+## API's added by official mods ##
+**Sets and Settlers**
