@@ -2,19 +2,19 @@ Dcore is the basic API that every single API, program, and mod runs off of. Ever
 
 ### Function List
 * [[print_log|dcore#dcoreprint_log]]
-* [[requireAPI|dcore#dcorerequireAPI]]
-* [[Error|dcore#dcoreError]]
-* [[Warning|dcore#dcoreWarning]]
-* [[loadSimilarApis|dcore#dcoreloadSimilarApis]]
-* [[runFileInAllMods|dcore#dcorerunFileInAllMods]]
-* [[checkForNewMessage|dcore#dcorecheckForNewMessage]]
-* [[openChannel|dcore#dcoreopenChannel]]
+* [[requireAPI|dcore#dcorerequireapi]]
+* [[Error|dcore#dcoreerror]]
+* [[Warning|dcore#dcorewarning]]
+* [[loadSimilarApis|dcore#dcoreloadsimilarapis]]
+* [[runFileInAllMods|dcore#dcorerunfileinallmods]]
+* [[checkForNewMessage|dcore#dcorecheckfornewmessage]]
+* [[openChannel|dcore#dcoreopenchannel]]
 * [[send|dcore#dcoresend]]
-* [[getEngineVersion|dcore#dcoregetEngineVersion]]
-* [[getBuild|dcore#dcoregetBuild]]
+* [[getEngineVersion|dcore#dcoregetengineversion]]
+* [[getBuild|dcore#dcoregetbuild]]
 * [[version|dcore#dcoreversion]]
-* [[getNBTStringFromTable|dcore#dcoregetNBTStringFromTable]]
-* [[convertTableToNBT|dcore#dcoreconvertTableToNBT]]
+* [[getNBTStringFromTable|dcore#dcoregetnbtstringfromtable]]
+* [[convertTableToNBT|dcore#dcoreconverttabletonbt]]
 
 
 ***
