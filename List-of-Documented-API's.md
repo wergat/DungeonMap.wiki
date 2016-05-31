@@ -10,7 +10,7 @@
 
 ## Terrain related APIs ##
 
-** Player/Entity APIs **
+## Player/Entity APIs ##
 * [[player|player (API)]]
 * [[entity|entity (API)]]
 * [[mob|mob (API)]]
