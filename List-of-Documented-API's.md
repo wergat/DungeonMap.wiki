@@ -1,6 +1,6 @@
 ** Core APIs **
-* [[dcore|dcore]]
-* [[configAPI|configAPI]]
+* [[dcore|dcore (API)]]
+* [[config|config (API)]]
 
 ** Item Related APIs **
 * [[advitem|advitem]]
