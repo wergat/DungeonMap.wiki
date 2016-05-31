@@ -2,10 +2,16 @@
 * [[dcore|dcore (API)]]
 * [[config|config (API)]]
 
-** Item Related APIs **
+** Item data/generation APIs **
 * [[advitem|advitem (API)]]
 * [[items|items (API)]]
 * [[potion|potion (API)]]
 * [[ench|ench (API)]]
 
-** Generation related APIs **
+** Terrain related APIs **
+
+** Player/Entity APIs **
+* [[player|player (API)]]
+* [[entity|entity (API)]]
+* [[mob|mob (API)]]
+* [[npc|npc (API)]]
