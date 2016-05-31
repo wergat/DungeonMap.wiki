@@ -1,0 +1,1 @@
+This API stores all the informations about enchantments. All the data is used to generate custom items, even if new Enchantments are being added by "real" mods or updates of Minecraft.
