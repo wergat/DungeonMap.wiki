@@ -1,1 +1,3 @@
 The player API offers the ability to precisely control players via commands. You can use it to get a players scribed value, the player's position and much more.
+
+You can get one player, ore multiple with a selector. You can add multiple players together or subtract them. You can also add multiple players together by adding a player(s) object and a array with player names in them, or a string with only one name together.
