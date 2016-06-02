@@ -1,1 +1,1 @@
-.created
+Dungeon Arena is a randomized "arena" with random mobs, random chests, and even random villager trades every round to help you survive the next round. Every round you must kill the boss in the center of the map and collect the key that it drops to proceed to the next round. Dungeon Arena was the first map to be released in this series of dungeon maps.
