@@ -1,14 +1,44 @@
-The potion API is the sister of advitem, with the only exception being that it creates randomized potions instead.
-Here's how to use it.
+The potion API is the sister of [[advitem|advitem (API)]], except instead of creating randomized items, it creates randomized potions.
 
-First of all, create a program in the root directory ("/") with these lines:
+### Function List
+* [[generatePotionItem|potion (API)#potiongeneratepotionitem]]
+* [[generateDropPotion|potion (API)#potiongeneratedroppotion]]
+* [[getPotionTableByID|potion (API)#potiongetpotiontablebyid]]
+* [[getRandomPotionColor|potion (API)#potiongetrandompotioncolor]]
+* [[getPotionDVByPid|potion (API)#potiongetpotiondvbypid]]
+* [[getPotionDVByEffectID|potion (API)#potiongetpotiondvbyeffectid]]
+* [[prefixOrSuffixName|potion (API)#potionprefixorsuffixname]]
+* [[getPotionForChest|potion (API)#potiongetpotionforchest]]
 
-```lua
-if dcore then
-    os.loadAPI(":dungeon/apis/dcore")
-end
-dcore.requireAPI("potion")
-```
 
-Great, now we can call functions from the potion API.
-First of all, we need to actually form our potion. TODO
+***
+### ``potion.generatePotionItem()``  
+**Arguments**: []  
+**Returns**: []  
+***
+### ``potion.generateDropPotion()``  
+**Arguments**: []  
+**Returns**: []  
+***  
+### ``potion.getPotionTableByID()``
+**Arguments**: []  
+**Returns**: [] 
+### ``potion.getRandomPotionColor()``
+**Arguments**: []  
+**Returns**: [] 
+### ``potion.getPotionDVByPid()``
+**Arguments**: []  
+**Returns**: []  
+***  
+### `'potion.getPotionDVByEffectID()``
+**Arguments**: []  
+**Returns**: []  
+***  
+### ``potion.prefixOrSuffixName()``
+**Arguments**: []  
+**Returns**: []  
+***  
+### ``potion.getPotionForChest()``
+**Arguments**: []  
+**Returns**: []  
+***
