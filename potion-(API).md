@@ -16,6 +16,7 @@ The potion API is the sister of [[advitem|advitem (API)]], except instead of cre
 **Arguments**: \[integer|integer\] (power, seed)
 **Returns**: \[table|integer\] (NBT of potion, cost of potion)
 Generates a randomized potion with the level of the potion (power) and an optional random seed.
+
 ***
 ### ``potion.generateDropPotion()``  
 **Arguments**: []  
