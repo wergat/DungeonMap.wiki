@@ -2,12 +2,12 @@ The thread API offers thread-like functionality. It can be used to run multiple 
 
 
 ### Function List
-* [[getThreads|thread (API)#threadgetThreads()]]
-* [[add|thread (API)#threadadd()]]
-* [[getThreadByID|thread (API)#threadgetThreadByID()]]
-* [[getLivingThreads|thread (API)#getLivingThreads()]]
-* [[kill|thread (API)#kill()]]
-* [[run|thread (API)#run()]]
+* [[getThreads|thread (API)#threadgetThreads]]
+* [[add|thread (API)#threadadd]]
+* [[getThreadByID|thread (API)#threadgetThreadByID]]
+* [[getLivingThreads|thread (API)#getLivingThreads]]
+* [[kill|thread (API)#kill]]
+* [[run|thread (API)#run]]
 
 
 ***
