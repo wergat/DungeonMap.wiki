@@ -11,6 +11,7 @@ The potion API is the sister of [[advitem|advitem (API)]], except instead of cre
 * [[getPotionForChest|potion (API)#potiongetpotionforchest]]
 
 
+
 ***
 ### ``potion.generatePotionItem()``  
 **Arguments**: \[integer|integer\] (power, seed)
