@@ -12,9 +12,7 @@ The thread API offers thread-like functionality. It can be used to run multiple 
 
 ***
 ### ``thread.getThreads()``  
-**Arguments**: none
-**Returns**: array  
+**Arguments**: none  
+**Returns**: [table]    
 This function returns all threads inside an array list. Each list entry contains the following informations:
-`{["data"],["name"],["status"]}`  
-Name is the name of the thread set at the initiation.  
-Status is the current state of the process. See [Coroutine (API) on the CC Wiki](http://www.computercraft.info/wiki/Coroutine_(API)) for more informations about the states of coroutines.  
+`{["data"],["name"],["status"]}`. `Name` is the name of the thread set at the initiation. `Status` is the current state of the process. See [Coroutine (API) on the CC Wiki](http://www.computercraft.info/wiki/Coroutine_(API)) for more informations about the states of coroutines.  
