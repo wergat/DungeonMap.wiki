@@ -14,13 +14,7 @@ Go ahead and upload "x.pkg" to pastebin, and keep safe the code it gives you, so
 
 ![pastebin put x.pkg](https://i.gyazo.com/12c8d750257f06e91c8b53d81606a2e2.png)
 
-By this point, you'll need to create your mod.info file. Handily enough, there's a small program that makes it a little easier to do the job. Type "dungeon/dev/minfCreator", and press enter.
-
-The program will ask you for some parameters, such as your name and the pastebin code you got earlier. If it asks what release it is, say "1", as this is your first release. Increment it to 2, 3, and so on as you update the mod.
-
-When it asks you if you want to upload it to pastebin, type "n".
-
-![Making mod.info](https://i.gyazo.com/b749f8b22be1d02ca3dcd4a9882d3a7f.png)
+By this point, you'll need to create your mod.info file. There's actually a different tutorial on that, so if you do not know how, check [[that|Modding-Tutorial-Mod.info]] out.
 
 Open a file browser and navigate to your minecraft installation, saves, your world, computer, and the PC ID. Edit mod.info with any text editor you have.
 
