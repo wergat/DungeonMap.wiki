@@ -18,7 +18,7 @@ Farben is an API that is loaded by [[advitem|advitem (API)]], and means "colors"
 **Arguments**: []  
 **Returns**: []  
 ***  
-### ``farben.getRarityLevelOfItem()``
+### ``farben.inspectColor()``
 **Arguments**: []  
 **Returns**: [] 
 ***  
