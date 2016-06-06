@@ -13,7 +13,7 @@ It also can load up the other APIs you have installed.
 ```lua
  os.loadAPI("advitem")
 ```  
-This piece of code loads up the [[advitem|advitem]] API, which can be used to generate items. Now you can use any function provided by the advitem API, and all the APIs it loads up, too. You can, and should, load up any API we provided that way. This way mod support is provided and the API is loaded as it should. 
+This piece of code loads up the [[advitem|advitem (API)]] API, which can be used to generate items. Now you can use any function provided by the advitem API, and all the APIs it loads up, too. You can, and should, load up any API we provided that way. This way mod support is provided and the API is loaded as it should. 
 ***
 ### Item Creation
 How about we try to summon an item? For that we need to generate an item, parse that to NBT and then run a command to summon the item. For this simple example, we do not need anything but the core API.
