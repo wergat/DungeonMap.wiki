@@ -19,8 +19,12 @@ Farben is an API that is loaded by [[advitem|advitem (API)]], and means "colors"
 
 ***  
 ### ``farben.qColorToCCColor()``  
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: [String]
+* String: The code of a color, such as "§0" or "§7".  
+
+**Returns**: [Number]  
+* Number: A color from the colors API, such as 512 for cyan.
+
 ***  
 ### ``farben.inspectColor()``
 **Arguments**: []  
