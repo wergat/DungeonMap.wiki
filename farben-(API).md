@@ -28,10 +28,10 @@ Farben is an API that is loaded by [[advitem|advitem (API)]], and means "colors"
 ***  
 ### ``farben.inspectColor()``
 **Arguments**: [Number]
-* String: A hexadecimal color converted to decimal, such as 16777215 ("FFFFFF" in hexadecimal, or white).  
+* String: A hexadecimal color converted to decimal, such as 32896 ("008080" in hexadecimal, or cyan).  
 
 **Returns**: [String]  
-* Number: A description of the color, such as "Really bright gray".
+* Number: A description of the color, such as "moderate cyan".
 
 ***  
 ### ``SS()``
