@@ -11,8 +11,11 @@ Farben is an API that is loaded by [[advitem|advitem (API)]], and means "colors"
 ***
 
 ### ``farben.getFCCodeByOfficialName()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: [String]
+* String: The name of a color in Minecraft's color system, such as "Black" or "Aqua".  
+  
+**Returns**: [String]  
+* String: The code of a color, such as "§0" or "§7".
 ***  
 ### ``farben.qColorToCCColor()``  
 **Arguments**: []  
