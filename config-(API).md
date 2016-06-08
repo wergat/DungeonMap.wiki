@@ -1,4 +1,4 @@
-This API loads settings from a corgi file. It is being loaded by the [[dcore API|dcore (API)]], and thus always included.
+This API loads settings from a corgi file. It is being loaded by the [[dcore API|dcore (API)]], and thus always included. The way this API works, is that you set all the settings when you API is loaded in case it is the first time the config is loaded. While doing this the defaults should be set, too. Then the function in your API can set/get the options. Don't forget to save the options after setting a bunch of them, so they get saved to a file.
 
 ### Function List
 * [[setDefault|config (API)#configsetDefault()]]
