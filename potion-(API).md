@@ -22,7 +22,7 @@ Generates a randomized potion with the level of the potion (power) and an option
 ### ``potion.generateDropPotion()``  
 **Arguments**: [integer|integer] (power, seed)  
 **Returns**: [table|string|integer] (NBT of potion, name of potion, damage of potion)
-Generates a randomized potion like [[potion.generatePotionItem||potion (API)#potiongeneratepotionitem]] but parses it to add the cost into the lore, save Price and Seed into the NBT, and returns the name & data value (for /give) as well.
+Generates a randomized potion like [[potion.generatePotionItem|potion (API)#potiongeneratepotionitem]] but parses it to add the cost into the lore, save Price and Seed into the NBT, and returns the name & data value (for /give) as well.
 
 ***  
 ### ``potion.getPotionTableByID()``
