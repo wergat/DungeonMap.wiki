@@ -1,1 +1,1 @@
-Sample text, lens flare!
+Click the text that says "Pages" above to see all the pages we have prepared for you.
