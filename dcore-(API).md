@@ -19,13 +19,13 @@ Dcore is the basic API that every single API, program, and mod runs off of. Ever
 
 ***
 ### ``dcore.print_log()``  
-**Arguments**: [string|string] (file, text)  
+**Arguments**: \[string|string\] (file, text)  
 **Returns**: [nil]  
 Writes text in the logs folder with the name file.
 
 ***
 ### ``dcore.requireAPI()``  
-**Arguments**: [string|string|...] (all the APIs that are to be required in dcore/apis)  
+**Arguments**: \[string|string|...\] (all the APIs that are to be required in dcore/apis)  
 **Returns**: [nil]  
 Loads the APIs stated that are in the folder dcore/apis for usage.
  
