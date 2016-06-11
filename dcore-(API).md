@@ -31,52 +31,68 @@ Loads the APIs stated that are in the folder dcore/apis for usage.
  
 ***  
 ### ``dcore.isModEnabled()``
-**Arguments**: []  
-**Returns**: [] 
+**Arguments**: \[string\] (API to check if enabled or not)  
+**Returns**: [boolean/nil]  
+Checks if a mod is enabled, or returns nil if it does not exist.
+
+***
 ### ``dcore.Error()``
 **Arguments**: []  
-**Returns**: [] 
+**Returns**: []  
+
+***
 ### ``dcore.Warning()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### `'dcore.loadSimilarApis()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``dcore.runFileInAllMods()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``dcore.checkForNewMessage()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``dcore.openChannel()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``dcore.send()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``dcore.getEngineVersion()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
 ### ``dcore.getBuild()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
 ### ``dcore.version()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
 ### ``dcore.getNBTStringFromTable()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
 ### ``dcore.convertTableToNBT()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
