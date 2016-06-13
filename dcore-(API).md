@@ -47,7 +47,7 @@ Causes an error message.
 **Returns**: []  
 
 ***  
-### `'dcore.loadSimilarApis()``
+### ``dcore.loadSimilarApis()``
 **Arguments**: []  
 **Returns**: []  
 
