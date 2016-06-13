@@ -37,8 +37,8 @@ Checks if a mod is enabled, or returns nil if it does not exist.
 
 ***
 ### ``dcore.Error()``
-**Arguments**: [string|number] (error message, level of error)  
-**Returns**: [nil]  
+**Arguments**: \[string|number\] (error message, level of error)  
+**Returns**: \[nil\]  
 Causes an error message.
 
 ***
