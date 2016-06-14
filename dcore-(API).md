@@ -39,12 +39,13 @@ Checks if a mod is enabled, or returns nil if it does not exist.
 ### ``dcore.Error()``
 **Arguments**: \[string|number\] (error message, level of error)  
 **Returns**: \[nil\]  
-Causes an error message.
+Causes an error message in the log.
 
 ***
 ### ``dcore.Warning()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string\] (text)  
+**Returns**: \[nil\]  
+Causes a warning message in the log.
 
 ***  
 ### ``dcore.loadSimilarApis()``
