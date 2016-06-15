@@ -59,8 +59,9 @@ Causes a warning message in the log.
 
 ***  
 ### ``dcore.checkForNewMessage()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[nil\]  
+**Returns**: \[nil\]  
+Checks for a new modem message directed at dcore.
 
 ***  
 ### ``dcore.openChannel()``
