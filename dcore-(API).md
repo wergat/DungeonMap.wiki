@@ -75,13 +75,15 @@ Checks for a new modem message directed at dcore.
 
 ***  
 ### ``dcore.getEngineVersion()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[nil\]  
+**Returns**: [number]  
+Returns the engine version.
 
 ***
 ### ``dcore.getBuild()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[nil\]  
+**Returns**: [number]  
+Returns the dcore build.
 
 ***
 ### ``dcore.version()``
