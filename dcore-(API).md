@@ -87,8 +87,9 @@ Returns the dcore build.
 
 ***
 ### ``dcore.version()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[nil\]  
+**Returns**: \[string\]  
+Returns the version of the current dcore build.
 
 ***
 ### ``dcore.getNBTStringFromTable()``
