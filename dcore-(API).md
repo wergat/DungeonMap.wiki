@@ -65,13 +65,15 @@ Checks for a new modem message directed at dcore.
 
 ***  
 ### ``dcore.openChannel()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[number\] (channel)  
+**Returns**: \[nil\]  
+Opens the channel specified for all modems.
 
 ***  
 ### ``dcore.send()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[number|number|string|string\] (channel, reply channel, message, target)  
+**Returns**: [nil]  
+Sends a message with the parameters given.
 
 ***  
 ### ``dcore.getEngineVersion()``
