@@ -95,8 +95,9 @@ Returns the version of the current dcore build.
 
 ***
 ### ``dcore.getNBTStringFromTable()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[table\] (nbt table)  
+**Returns**: \[string\]  
+Turns a table with data into a string suitable for Minecraft commands.
 
 ***
 ### ``dcore.convertTableToNBT()``
