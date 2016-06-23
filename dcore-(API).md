@@ -117,6 +117,6 @@ Turns a string suitable for Minecraft commands and turns it into a table.
 ### ``dcore.convertNBTToTable()``
 **Arguments**: \[string\] (nbt string)  
 **Returns**: \[table\]  
-See [[convertNBTtoTable|dcore (API)#dcoreconvertnbttotable]]
+See [[convertNBTtoTable|dcore (API)#dcoreconvertnbttotable]].
 
 ***
