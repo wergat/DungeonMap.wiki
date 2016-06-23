@@ -15,6 +15,8 @@ Dcore is the basic API that every single API, program, and mod runs off of. Ever
 * [[version|dcore (API)#dcoreversion]]
 * [[getNBTStringFromTable|dcore (API)#dcoregetnbtstringfromtable]]
 * [[convertTableToNBT|dcore (API)#dcoreconverttabletonbt]]
+* [[convertNBTtoTable|dcore (API)#dcoreconvertnbttotable]]
+* [[convertNBTToTable|dcore (API)#dcoreconvertnbttotable]]
 
 
 ***
@@ -101,7 +103,20 @@ Turns a table with data into a string suitable for Minecraft commands.
 
 ***
 ### ``dcore.convertTableToNBT()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[table\] (nbt table)  
+**Returns**: \[string\]  
+See [[getNBTStringFromTable|dcore (API)#dcoregetnbtstringfromtable]].
+
+***
+### ``dcore.convertNBTtoTable()``
+**Arguments**: \[string\] (nbt string)  
+**Returns**: \[table\]  
+Turns a string suitable for Minecraft commands and turns it into a table.
+
+***
+### ``dcore.convertNBTToTable()``
+**Arguments**: \[string\] (nbt string)  
+**Returns**: \[table\]  
+See [[convertNBTtoTable|dcore (API)#dcoreconvertnbttotable]]
 
 ***
