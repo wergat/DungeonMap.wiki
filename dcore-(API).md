@@ -51,8 +51,9 @@ Causes a warning message in the log.
 
 ***  
 ### ``dcore.loadSimilarApis()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string\] (API name)  
+**Returns**: \[nil\]  
+Loads the API name given as the argument from all mods. For example, dcore.loadSimilarApis("advitem") will load the one from Sets & Settlers and other any mods that modify advitem.
 
 ***  
 ### ``dcore.runFileInAllMods()``
