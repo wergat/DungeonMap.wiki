@@ -57,8 +57,9 @@ Loads the API name given as the argument from all mods. For example, dcore.loadS
 
 ***  
 ### ``dcore.runFileInAllMods()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string\] (file name)  
+**Returns**: \[nil\]  
+Runs a file that is in all mods in the event folder. For example, dcore.runFileInAllMods("boot") could run SaS/event/boot.
 
 ***  
 ### ``dcore.checkForNewMessage()``
