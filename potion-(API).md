@@ -35,7 +35,7 @@ Returns an effect table, such as
 
 ### ``potion.getRandomPotionColor()``
 **Arguments**: [nil]  
-**Returns**: [number] 
+**Returns**: [number]  
 Returns a random number from 1 to 14, designed for potion colors. May vary depending on version.
 
 ### ``potion.getPotionDVByPid()``
@@ -45,7 +45,7 @@ Returns a random number from 1 to 14, designed for potion colors. May vary depen
 ***  
 ### `'potion.getPotionDVByEffectID()``
 **Arguments**: []  
-**Returns**: [] 
+**Returns**: []  
  
 ***  
 ### ``potion.prefixOrSuffixName()``
