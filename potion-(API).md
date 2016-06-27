@@ -26,24 +26,35 @@ Generates a randomized potion like [[potion.generatePotionItem|potion (API)#poti
 
 ***  
 ### ``potion.getPotionTableByID()``
-**Arguments**: []  
-**Returns**: [] 
+**Arguments**: [number] (id)  
+**Returns**: [table]  
+Returns an effect table, such as 
+```lua
+{["name"] = "Speed",["potion"] = "Swiftness",["corrupt"] = true,["good"] = true,["max"] = -1,["allowDuration"] = true,["colorID"] = 2}
+```
+
 ### ``potion.getRandomPotionColor()``
-**Arguments**: []  
-**Returns**: [] 
+**Arguments**: [nil]  
+**Returns**: [number] 
+Returns a random number from 1 to 14, designed for potion colors. May vary depending on version.
+
 ### ``potion.getPotionDVByPid()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### `'potion.getPotionDVByEffectID()``
 **Arguments**: []  
-**Returns**: []  
+**Returns**: [] 
+ 
 ***  
 ### ``potion.prefixOrSuffixName()``
 **Arguments**: []  
 **Returns**: []  
+
 ***  
 ### ``potion.getPotionForChest()``
 **Arguments**: []  
 **Returns**: []  
+
 ***
