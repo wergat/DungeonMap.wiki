@@ -44,7 +44,7 @@ Returns a random number from 1 to 14, designed for potion colors. May vary depen
 Adds 8192 or 16384 to the first input, depending on if the potion is throwable or not.
 
 ***  
-### `'potion.getPotionDVByEffectID()``
+### ``potion.getPotionDVByEffectID()``
 **Arguments**: []  
 **Returns**: []  
  
