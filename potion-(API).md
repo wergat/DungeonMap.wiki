@@ -39,15 +39,16 @@ Returns an effect table, such as
 Returns a random number from 1 to 14, designed for potion colors. May vary depending on version.
 
 ### ``potion.getPotionDVByPid()``
-**Arguments**: \[number|boolean\] (current damage, is throwable)  
+**Arguments**: \[number|boolean\] (color ID, is throwable)  
 **Returns**: \[number\]  
 Adds 8192 or 16384 to the first input, depending on if the potion is throwable or not.
 
 ***  
 ### ``potion.getPotionDVByEffectID()``
-**Arguments**: []  
-**Returns**: []  
- 
+**Arguments**: \[number|boolean\] (effect ID, is throwable)  
+**Returns**: \[number\]  
+Adds 8192 or 16384 to the color ID specified with the effect ID, depending on if the potion is throwable or not. 
+
 ***  
 ### ``potion.prefixOrSuffixName()``
 **Arguments**: []  
