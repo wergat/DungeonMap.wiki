@@ -14,13 +14,13 @@ The potion API is the sister of [[advitem|advitem (API)]], except instead of cre
 
 ***
 ### ``potion.generatePotionItem()``  
-**Arguments**: \[integer|integer\] (power, seed)  
+**Arguments**: \[integer|integer\] (power, optional seed)  
 **Returns**: \[table|integer\ (NBT of potion, cost of potion)  
 Generates a randomized potion with the level of the potion (power) and an optional random seed.
 
 ***
 ### ``potion.generateDropPotion()``  
-**Arguments**: \[integer|integer\] (power, seed)  
+**Arguments**: \[integer|integer\] (power, optional seed)  
 **Returns**: \[table|string|integer\] (NBT of potion, name of potion, damage of potion)
 Generates a randomized potion like [[potion.generatePotionItem|potion (API)#potiongeneratepotionitem]] but parses it to add the cost into the lore, save Price and Seed into the NBT, and returns the name & data value (for /give) as well.
 
@@ -51,8 +51,9 @@ Adds 8192 or 16384 to the color ID specified with the effect ID, depending on if
 
 ***  
 ### ``potion.prefixOrSuffixName()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[string|number\] (potion name, optional seed)  
+**Returns**: \[string\]  
+Adds a random prefix or suffix to the given string and returns it.
 
 ***  
 ### ``potion.getPotionForChest()``
