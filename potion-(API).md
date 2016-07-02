@@ -57,7 +57,8 @@ Adds a random prefix or suffix to the given string and returns it.
 
 ***  
 ### ``potion.getPotionForChest()``
-**Arguments**: []  
-**Returns**: []  
+**Arguments**: \[number\] (power)  
+**Returns**: \[table\]  
+Returns a table suitable for the [[chest|chest (API)]] API.
 
 ***
