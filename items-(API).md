@@ -1,13 +1,13 @@
-This API stores varios item data. This is the go-to API, if you want to get informations about items, like durability, ID or name.
+This API stores various item data. This is the go-to API, if you want to get information about items, like durability, ID or name.
 
 ***
 
 ### Functions
-* [[getItem|#itemsgetitem]]
-* [[setItem|#itemssetitem]]
-* [[getName|#itemsgetname]]
-* [[getIDWithName|#itemsgetidwithname]]
-* [[getDurability|#itemsgetdurability]]
+* [[getItem|items (API)#itemsgetitem]]
+* [[setItem|items (API)#itemssetitem]]
+* [[getName|items (API)#itemsgetname]]
+* [[getIDWithName|items (API)#itemsgetidwithname]]
+* [[getDurability|items (API)#itemsgetdurability]]
 
 
 ***  
