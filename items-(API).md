@@ -3,32 +3,23 @@ This API stores varios item data. This is the go-to API, if you want to get info
 ***
 
 ### Functions
-[getItem(itemID)](#get-item) <br>
-[setItem(itemID,data)](#set-item) <br>
-[getName(itemID)](#get-name) <br>
-[getIDWithName(itemName)](#get-it-with-name) <br>
-[getDurability(itemID)](#get-durability) <br>
+* [[getItem|#itemsgetitem]]
+* [[setItem|#itemssetitem]]
+* [[getName|#itemsgetname]]
+* [[getIDWithName|#itemsgetidwithname]]
+* [[getDurability|#itemsgetdurability]]
+
+
+***  
+### ``items.getItem()``
+**Arguments**: \[number\] (pre-1.7 item ID)  
+**Returns**: \[nil\]  
+Returns the table for a pre-1.7 item ID. See the top of the [[items API file|https://github.com/wergat/DungeonMap/blob/master/dcore/apis/items]].
+
+***  
+### ``items.setItem()``
+**Arguments**: \[number|table\] (pre-1.7 item ID, table for that item)  
+**Returns**: \[nil\]  
+Adds an item to the list with the ID given and the table given.
 
 ***
-
-### <u>getItem</u> <a name="get-item"></a>
-Use this function to get table full of informations for a specific item, using it's ID.
-```lua
--- How to get the name of the item with id 299
--- Requires itemID as input (number)
-local itemID = 299
-
--- Returns item data (table)
-local itemData = items.getItem(itemID)
-
--- Prints the name of the item with id 299, a leather tunic.
-print(itemData["Name"])
-``` 
-
-### <u>setItem</u> <a name="set-item"></a>
-Use this function to add a new item to the api, or to edit an already existing item.
-```lua
--- How to change the name of item with id 2
-local itemID = 2
-``` 
-
