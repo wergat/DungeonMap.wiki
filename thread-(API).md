@@ -20,7 +20,7 @@ This function returns all threads inside an array list. Each list entry contains
 ***
 ### ``thread.add()``  
 **Arguments**: \[function|name\] (function to be used as the thread, name of thread)  
-**Returns**: [number] (number of threads)  
+**Returns**: \[number\] (number of threads)  
 Adds a thread with the name specified that calls the function given.
 
 ***  
