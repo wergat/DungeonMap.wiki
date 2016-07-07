@@ -23,3 +23,9 @@ Returns the table for a pre-1.7 item ID. See the top of the [[items API file|htt
 Adds an item to the list with the ID given and the table given.
 
 ***
+### ``items.getName()``
+**Arguments**: \[number\] (pre-1.7 item ID)  
+**Returns**: \[string\]  
+Returns the display name of an item.
+
+***
