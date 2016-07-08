@@ -29,3 +29,9 @@ Adds an item to the list with the ID given and the table given.
 Returns the display name of an item.
 
 ***
+### ``items.getIDWithName()``
+**Arguments**: \[string\] (post-1.7 item ID)  
+**Returns**: \[number\] (pre-1.7 item ID)  
+Converts a post-1.7 item ID to a pre-1.7 item ID.
+
+***
