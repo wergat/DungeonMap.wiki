@@ -8,6 +8,8 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getName|items (API)#itemsgetname]]
 * [[getIDWithName|items (API)#itemsgetidwithname]]
 * [[getDurability|items (API)#itemsgetdurability]]
+* [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
+
 There's more functions, this is WIP
 
 ***  
@@ -39,5 +41,11 @@ Converts a post-1.7 item ID to a pre-1.7 item ID.
 **Arguments**: \[number or string\] (item ID)  
 **Returns**: \[number\] (maximum durability of item)  
 Returns the maximum durability of an item, or errors if it could not be found.
+
+***
+### ``items.getAllItemsOfType()``
+**Arguments**: \[string or table\] (type to search for, or table of types to search for)  
+**Returns**: \[table\] (items of type specified)  
+Returns all items of the type(s) specified.
 
 ***
