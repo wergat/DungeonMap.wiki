@@ -8,7 +8,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getName|items (API)#itemsgetname]]
 * [[getIDWithName|items (API)#itemsgetidwithname]]
 * [[getDurability|items (API)#itemsgetdurability]]
-
+There's more functions, this is WIP
 
 ***  
 ### ``items.getItem()``
@@ -33,5 +33,11 @@ Returns the display name of an item.
 **Arguments**: \[string\] (post-1.7 item ID)  
 **Returns**: \[number\] (pre-1.7 item ID)  
 Converts a post-1.7 item ID to a pre-1.7 item ID.
+
+***
+### ``items.getDurability()``
+**Arguments**: \[number or string\] (item ID)  
+**Returns**: \[number\] (maximum durability of item)  
+Returns the maximum durability of an item, or errors if it could not be found.
 
 ***
