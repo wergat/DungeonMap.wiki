@@ -7,6 +7,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[setItem|items (API)#itemssetitem]]
 * [[getName|items (API)#itemsgetname]]
 * [[getIDWithName|items (API)#itemsgetidwithname]]
+* [[getIDWithID|items (API)#itemsgetidwithid]]
 * [[getDurability|items (API)#itemsgetdurability]]
 * [[useRightItemID|items (API)#itemsuserightitemid]]
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
@@ -33,9 +34,17 @@ Returns the display name of an item.
 
 ***
 ### ``items.getIDWithName()``
+**Arguments**: \[string\] (display name of item)  
+**Returns**: \[number\] (pre-1.7 item ID)  
+Converts the display name of an item to a pre-1.7 item ID.
+For example, "Iron Chestplate" will convert to 307.
+
+***
+### ``items.getIDWithID()``
 **Arguments**: \[string\] (post-1.7 item ID)  
 **Returns**: \[number\] (pre-1.7 item ID)  
 Converts a post-1.7 item ID to a pre-1.7 item ID.
+For example, "minecraft:iron_chestplate" will convert to 307.
 
 ***
 ### ``items.getDurability()``
