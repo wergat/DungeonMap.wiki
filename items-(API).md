@@ -10,6 +10,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getIDWithID|items (API)#itemsgetidwithid]]
 * [[getDurability|items (API)#itemsgetdurability]]
 * [[useRightItemID|items (API)#itemsuserightitemid]]
+* [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillage]]
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
 
 There's more functions, this is WIP
@@ -57,6 +58,12 @@ Returns the maximum durability of an item, or errors if it could not be found.
 **Arguments**: \[number or string\] (item ID)  
 **Returns**: \[number or string\] (proper ID)  
 Converts a pre-1.7 ID or post-1.7 ID to its proper form depending on the config.
+
+***
+### ``items.useRightItemIDForVillager()``
+**Arguments**: \[number or string\] (item ID)  
+**Returns**: \[number or string\] (proper ID)  
+See [[getIDWithID|items (API)#itemsgetidwithid]].
 
 ***
 ### ``items.getAllItemsOfType()``
