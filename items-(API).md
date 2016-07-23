@@ -10,7 +10,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getIDWithID|items (API)#itemsgetidwithid]]
 * [[getDurability|items (API)#itemsgetdurability]]
 * [[useRightItemID|items (API)#itemsuserightitemid]]
-* [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillage]]
+* [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillager]]
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
 
 There's more functions, this is WIP
