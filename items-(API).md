@@ -75,7 +75,7 @@ Returns all items of the type(s) specified as numbers like {1,2,3}.
 ***
 ### ``items.getOneItemWithTag()``
 **Arguments**: \[string or table\] (type to search for, or table of types to search for)  
-**Returns**: \[table\] (items of type specified)  
-Returns a randomized item of the tag selected based off of [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]].
+**Returns**: \[number\] (randomized item of type specified)  
+Returns a randomized item of the type selected based off of [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]].
 
 ***
