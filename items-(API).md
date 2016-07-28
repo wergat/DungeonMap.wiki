@@ -12,6 +12,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[useRightItemID|items (API)#itemsuserightitemid]]
 * [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillager]]
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
+* [[getOneItemWithTag|items (API)#itemsgetoneitemwithtag]]
 
 There's more functions, this is WIP
 
@@ -69,6 +70,12 @@ See [[getIDWithID|items (API)#itemsgetidwithid]].
 ### ``items.getAllItemsOfType()``
 **Arguments**: \[string or table\] (type to search for, or table of types to search for)  
 **Returns**: \[table\] (items of type specified)  
-Returns all items of the type(s) specified.
+Returns all items of the type(s) specified as numbers like {1,2,3}.
+
+***
+### ``items.getOneItemWithTag()``
+**Arguments**: \[string or table\] (type to search for, or table of types to search for)  
+**Returns**: \[table\] (items of type specified)  
+Returns a randomized item of the tag selected based off of [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]].
 
 ***
