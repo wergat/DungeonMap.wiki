@@ -8,6 +8,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getName|items (API)#itemsgetname]]
 * [[getIDWithName|items (API)#itemsgetidwithname]]
 * [[getIDWithID|items (API)#itemsgetidwithid]]
+* [[getItemWithStringID|items (API)#itemsgetitemwithstringid]]
 * [[getDurability|items (API)#itemsgetdurability]]
 * [[useRightItemID|items (API)#itemsuserightitemid]]
 * [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillager]]
@@ -43,10 +44,16 @@ For example, "Iron Chestplate" will convert to 307.
 
 ***
 ### ``items.getIDWithID()``
+**Arguments**: \[string\] (item ID)  
+**Returns**: \[number\] (pre-1.7 item ID)  
+Converts any item ID to a pre-1.7 item ID.
+For example, "minecraft:iron_chestplate" will convert to 307, or "307" will convert to 307.
+
+***
+### ``items.getItemWithStringID()``
 **Arguments**: \[string\] (post-1.7 item ID)  
 **Returns**: \[number\] (pre-1.7 item ID)  
-Converts a post-1.7 item ID to a pre-1.7 item ID.
-For example, "minecraft:iron_chestplate" will convert to 307.
+Returns an item table for a post-1.7 item ID.
 
 ***
 ### ``items.getDurability()``
