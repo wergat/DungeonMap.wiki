@@ -14,6 +14,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[useRightItemIDForVillager|items (API)#itemsuserightitemidforvillager]]
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
 * [[getOneItemWithTag|items (API)#itemsgetoneitemwithtag]]
+* [[registerItemType|items (API)#itemsregisteritemtype]]
 
 There's more functions, this is WIP
 
@@ -84,5 +85,11 @@ Returns all items of the type(s) specified as numbers like {1,2,3}.
 **Arguments**: \[string or table\] (type to search for, or table of types to search for)  
 **Returns**: \[number\] (randomized item of type specified)  
 Returns a randomized item of the type selected based off of [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]].
+
+***
+### ``items.registerItemType()``
+**Arguments**: \[string|string or table\] (table in itemtypes, data)  
+**Returns**: \[nil\] (randomized item of type specified)  
+Adds a new item type in the table itemTypes.
 
 ***
