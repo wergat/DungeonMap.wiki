@@ -15,6 +15,7 @@ This API stores various item data. This is the go-to API, if you want to get inf
 * [[getAllItemsOfType|items (API)#itemsgetallitemsoftype]]
 * [[getOneItemWithTag|items (API)#itemsgetoneitemwithtag]]
 * [[registerItemType|items (API)#itemsregisteritemtype]]
+* [[getItemTypesOfParent|items (API)#itemsgetitemtypesofparent]]
 
 There's more functions, this is WIP
 
@@ -91,5 +92,11 @@ Returns a randomized item of the type selected based off of [[getAllItemsOfType|
 **Arguments**: \[string|string or table\] (table in itemtypes, data)  
 **Returns**: \[nil\] (randomized item of type specified)  
 Adds a new item type in the table itemTypes.
+
+***
+### ``items.getItemTypesOfParent()``
+**Arguments**: \[string\] (name of table in itemtypes [parent])  
+**Returns**: \[table\] (the item type table in itemTypes; itemTypes[parent])  
+Returns the item types of the parent string given.
 
 ***
